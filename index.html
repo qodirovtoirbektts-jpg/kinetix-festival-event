@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINETIX 2026 — Global Music, Tech & Creative Festival Management</title>
+  <meta name="description" content="Kinetix 2026 is an experiential festival and summit gathering 25,000 attendees, 80+ global electronic artists, and synthetic AI visionaries.">
+  <meta name="keywords" content="Event Management, Festival Website, Kinetix, Tickets, Electronic Music, Creative Tech, Lineup">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="KINETIX 2026 — Global Festival & Summit">
+  <meta property="og:description" content="3 Days, 4 Stages, 80+ Artists. Berlin Olympic Arena. October 24-26, 2026.">
+  <meta property="og:image" content="./assets/images/festival-hero.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23090414'/><path d='M25 20 L45 50 L25 80 L50 80 L70 50 L50 20 Z' fill='%23e2f952'/><circle cx='75' cy='50' r='12' fill='%23ff2a70'/></svg>">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVIGATION
+       ========================================================================== -->
+  <header class="event-nav" id="topNav">
+    <div class="container nav-wrapper">
+      <a href="#" class="event-brand" aria-label="Kinetix 2026 Home">
+        <span class="brand-flash-badge">KTX</span>
+        <span class="brand-name">KINETIX<span class="text-lime">'26</span></span>
+      </a>
+
+      <nav aria-label="Festival Navigation">
+        <ul class="nav-links-list">
+          <li><a href="#lineup">Lineup</a></li>
+          <li><a href="#badge-builder">Badge Pass</a></li>
+          <li><a href="#venue">Venue Map</a></li>
+          <li><a href="#tickets">Tickets</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Schedule Tracker -->
+        <span id="scheduleCountBadge" class="artist-stage-badge" style="cursor: pointer;" onclick="showToast('Your saved schedule is active!')">
+          2 Saved
+        </span>
+
+        <!-- Theme Selector -->
+        <div class="theme-pill-selector" role="group" aria-label="Theme Switcher">
+          <button class="theme-opt-btn active" data-theme-set="dark" title="Electric Night Mode">⚡ Night</button>
+          <button class="theme-opt-btn" data-theme-set="light" title="Daylight Rave Mode">☀️ Rave</button>
+          <button class="theme-opt-btn" data-theme-set="acid" title="Acid Cyber Mode">🧪 Acid</button>
+        </div>
+
+        <button class="btn-brutal btn-lime btn-sm-brutal" onclick="openCheckoutModal('VIP Backstage Pass')">
+          Get Tickets
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero-festival" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="festival-badge-pill">
+          <span>✦ OCT 24 - 26, 2026</span>
+          <span style="color: #ffffff;">• BERLIN OLYMPIC ARENA</span>
+        </div>
+
+        <h1 class="hero-main-title">
+          WHERE SOUND MEETS <br>
+          <span class="gradient-text-acid">SYNTHETIC FUTURE.</span>
+        </h1>
+
+        <p class="hero-description">
+          80+ global electronic headliners, neural visual architects, and interactive installations across 4 sensory arenas. 25,000 festival-goers united in sound.
+        </p>
+
+        <!-- Sound Beat Visualizer -->
+        <div class="sound-equalizer-strip" title="Live BPM Visualizer">
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <span style="font-family: var(--font-mono); font-size: 0.8rem; margin-left: 0.8rem; color: var(--neon-lime);">
+            142 BPM LIVE • ARENA SOUNDCHECK
+          </span>
+        </div>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#tickets" class="btn-brutal btn-lime">
+            Claim Early Bird Pass →
+          </a>
+          <a href="#lineup" class="btn-brutal btn-ghost-brutal">
+            Explore 3-Day Lineup
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Ticket Box & Live Countdown -->
+      <div class="hero-ticket-box">
+        <div class="ticket-header-meta">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">EVENT COUNTDOWN</div>
+            <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 800;">DOORS OPEN IN:</div>
+          </div>
+          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">94% SOLD OUT</span>
+        </div>
+
+        <!-- Countdown Tiles -->
+        <div class="countdown-tiles-grid">
+          <div class="timer-cell">
+            <div class="timer-num" id="cdDays">184</div>
+            <div class="timer-label">Days</div>
+          </div>
+          <div class="timer-cell">
+            <div class="timer-num" id="cdHours">14</div>
+            <div class="timer-label">Hours</div>
+          </div>
+          <div class="timer-cell">
+            <div class="timer-num" id="cdMinutes">28</div>
+            <div class="timer-label">Mins</div>
+          </div>
+          <div class="timer-cell">
+            <div class="timer-num" id="cdSeconds" style="color: var(--neon-pink);">45</div>
+            <div class="timer-label">Secs</div>
+          </div>
+        </div>
+
+        <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
+          <div style="display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 700; margin-bottom: 0.4rem;">
+            <span>Phase 2 Tickets Remaining:</span>
+            <span class="text-lime">142 Passes</span>
+          </div>
+          <div style="width: 100%; height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden;">
+            <div style="width: 86%; height: 100%; background: var(--acid-gradient);"></div>
+          </div>
+        </div>
+
+        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('General Admission Tier')" style="width: 100%;">
+          Fast Checkout with Apple Pay ⚡
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MARQUEE RUNNER BAND
+       ========================================================================== -->
+  <aside class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      ✦ 3 DAYS ✦ 4 STAGES ✦ 80+ ARTISTS & VISIONARIES ✦ 25,000 ATTENDEES ✦ BERLIN OLYMPIC ARENA ✦ OCTOBER 24-26, 2026 ✦ 3 DAYS ✦ 4 STAGES ✦ 80+ ARTISTS & VISIONARIES ✦ 25,000 ATTENDEES ✦ BERLIN OLYMPIC ARENA ✦ OCTOBER 24-26, 2026 ✦
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       INTERACTIVE LINEUP & SCHEDULE
+       ========================================================================== -->
+  <section class="section-event" id="lineup">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="tag-pill">Curated Program</span>
+        <h2 class="section-headline">Headliners & Keynote Visionaries</h2>
+        <p style="color: var(--text-secondary); font-size: 1.1rem;">
+          Experience groundbreaking live synthesis, spatial techno, and visionary discussions on synthetic intelligence and audio-visual performance.
+        </p>
+      </div>
+
+      <!-- Filters -->
+      <div class="lineup-filter-row">
+        <div class="day-pills-group" role="tablist">
+          <button class="day-btn active" data-day="day1">FRI OCT 24</button>
+          <button class="day-btn" data-day="day2">SAT OCT 25</button>
+          <button class="day-btn" data-day="day3">SUN OCT 26</button>
+          <button class="day-btn" data-day="all">ALL DAYS</button>
+        </div>
+
+        <div class="stage-pills-group">
+          <button class="stage-btn active" data-stage="all">All Arenas</button>
+          <button class="stage-btn" data-stage="mainstage">Mainstage Electro</button>
+          <button class="stage-btn" data-stage="arena">Keynote Arena</button>
+          <button class="stage-btn" data-stage="dome">Future AI Dome</button>
+          <button class="stage-btn" data-stage="lounge">Ambient Lounge</button>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="lineup-cards-grid" id="lineupGrid">
+        <!-- Dynamic JS Render -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ⭐ DYNAMIC BADGE & TICKET PASS GENERATOR
+       ========================================================================== -->
+  <section class="section-event" id="badge-builder" style="background: var(--bg-surface); border-top: 3px solid #ffffff; border-bottom: 3px solid #ffffff;">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="tag-pill" style="background: var(--neon-lime); color: #090414;">Interactive Badge Lab</span>
+        <h2 class="section-headline">Generate Your Festival Hologram Pass</h2>
+        <p style="color: var(--text-secondary); font-size: 1.1rem;">
+          Type your credentials, select your festival access tier, and watch your personalized holographic pass generate live.
+        </p>
+      </div>
+
+      <div class="badge-generator-container">
+        <!-- Inputs & Tier Choices -->
+        <div>
+          <h3 style="font-size: 1.4rem; margin-bottom: 1.5rem;">Select Access Tier:</h3>
+
+          <div class="ticket-tiers-selection">
+            <!-- Tier 1 -->
+            <div class="tier-option-card" data-tier-name="GENERAL ADMISSION" data-tier-price="$149" data-tier-color="#00f0ff">
+              <div>
+                <h4 style="font-size: 1.15rem;">GA 3-Day Festival Pass</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Access to all 4 stages & sound arenas</p>
+              </div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-cyan">$149</div>
+            </div>
+
+            <!-- Tier 2 -->
+            <div class="tier-option-card selected" data-tier-name="VIP BACKSTAGE PASS" data-tier-price="$349" data-tier-color="#ff2a70">
+              <div>
+                <h4 style="font-size: 1.15rem;">VIP Backstage Pass (Popular)</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Fast-track entry, open bar & artist lounge</p>
+              </div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-pink">$349</div>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="tier-option-card" data-tier-name="FOUNDER & PATRON ALL-ACCESS" data-tier-price="$799" data-tier-color="#e2f952">
+              <div>
+                <h4 style="font-size: 1.15rem;">Founder & Patron Pass</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Exclusive speaker dinner & NFT lifetime access</p>
+              </div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-lime">$799</div>
+            </div>
+          </div>
+
+          <!-- Attendee Details -->
+          <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">
+                Your Full Name:
+              </label>
+              <input type="text" id="passNameInput" value="Alexandra Vance" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; outline: none;">
+            </div>
+
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">
+                Studio, Label or Company:
+              </label>
+              <input type="text" id="passOrgInput" value="@SOUND_STUDIO_BERLIN" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-mono); font-size: 0.95rem; outline: none;">
+            </div>
+          </div>
+
+          <button class="btn-brutal btn-lime" onclick="openCheckoutModal(currentTier.name)" style="width: 100%;">
+            Confirm & Mint Digital Pass →
+          </button>
+        </div>
+
+        <!-- The Physical Holographic Card Simulation -->
+        <div>
+          <div class="hologram-pass-card">
+            <!-- Lanyard Slot -->
+            <div class="lanyard-hole"></div>
+
+            <div class="pass-header">
+              <div>
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon-lime);">BERLIN ARENA • 2026</div>
+                <div class="pass-event-title">KINETIX '26</div>
+              </div>
+              <span id="passCardTier" class="pass-tier-badge">VIP BACKSTAGE PASS</span>
+            </div>
+
+            <!-- Center Attendee Identity -->
+            <div class="pass-attendee-info">
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">OFFICIAL ATTENDEE</div>
+              <div class="pass-name-display" id="passCardName">ALEXANDRA VANCE</div>
+              <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan);" id="passCardOrg">@SOUND_STUDIO_BERLIN</div>
+            </div>
+
+            <!-- Barcode & Gate Verification -->
+            <div class="pass-barcode-strip">
+              <div>
+                <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted);">PASS ID / ENCRYPTED NFC</div>
+                <div style="font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700;" id="passCardId">KTX-26-84912</div>
+              </div>
+              <div class="barcode-lines" title="NFC Barcode">||||||||||||||||||</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       VENUE RADAR MAP
+       ========================================================================== -->
+  <section class="section-event" id="venue">
+    <div class="container">
+      <div class="section-head-center">
+        <span class="tag-pill">Arena Layout</span>
+        <h2 class="section-headline">Interactive Experience Zones</h2>
+        <p style="color: var(--text-secondary); font-size: 1.1rem;">
+          Click any zone below to view stage capacity, sound output, and live activities.
+        </p>
+      </div>
+
+      <div class="map-canvas-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed rgba(255,255,255,0.2); padding-bottom: 1rem;">
+          <h3 style="font-size: 1.3rem;">BERLIN OLYMPIC STADIUM VENUE MAP</h3>
+          <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--neon-lime);">
+            <span class="zone-ping-dot"></span> 4 ZONES ACTIVE
+          </span>
+        </div>
+
+        <div class="venue-radar-grid">
+          <div class="zone-box" data-zone-name="MAINSTAGE ELECTRO" data-zone-cap="14,000 capacity" data-zone-sound="118 dB Sound Wall">
+            <span class="zone-ping-dot"></span>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">01. Mainstage Electro</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">14,000 Cap • 360 Lasers</p>
+          </div>
+
+          <div class="zone-box" data-zone-name="FUTURE AI DOME" data-zone-cap="4,500 capacity" data-zone-sound="Spatial 64-Channel Audio">
+            <span class="zone-ping-dot" style="background: var(--neon-pink); box-shadow: 0 0 10px var(--neon-pink);"></span>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">02. Future AI Dome</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">4,500 Cap • Hologram Projections</p>
+          </div>
+
+          <div class="zone-box" data-zone-name="VIP SKYDECK LOUNGE" data-zone-cap="1,200 VIPs" data-zone-sound="Premium Acoustic Treatment">
+            <span class="zone-ping-dot" style="background: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan);"></span>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">03. VIP Skydeck Lounge</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">1,200 VIP Cap • Artist Meet & Greet</p>
+          </div>
+
+          <div class="zone-box" data-zone-name="NIGHT STREET MARKET" data-zone-cap="Unlimited" data-zone-sound="Ambient chill zone">
+            <span class="zone-ping-dot" style="background: var(--neon-orange); box-shadow: 0 0 10px var(--neon-orange);"></span>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">04. Street Food & Biergarten</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">30+ Artisanal Food Trucks</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TICKETS CALL TO ACTION
+       ========================================================================== -->
+  <section class="section-event" id="tickets" style="text-align: center;">
+    <div class="container">
+      <div style="background: var(--neon-lime); color: #090414; border: 4px solid #ffffff; border-radius: var(--radius-xl); padding: 5rem 2rem; box-shadow: 12px 12px 0px var(--neon-pink);">
+        <h2 style="font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1; margin-bottom: 1.5rem;">
+          DON'T MISS THE BIGGEST EVENT OF 2026.
+        </h2>
+        <p style="font-size: 1.25rem; font-weight: 700; max-width: 680px; margin: 0 auto 2.5rem;">
+          Tier 2 Early-Bird tickets will close when the countdown timer hits zero. Group discounts available for 5+ attendees.
+        </p>
+        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('VIP All-Access')" style="font-size: 1.2rem; padding: 1.1rem 2.8rem;">
+          Get Your Passes Now →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="event-footer">
+    <div class="container">
+      <div class="footer-brutal-grid">
+        <div>
+          <div class="event-brand" style="margin-bottom: 1rem;">
+            <span class="brand-flash-badge">KTX</span>
+            <span class="brand-name">KINETIX<span class="text-lime">'26</span></span>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; max-width: 320px;">
+            The world's leading creative convergence festival. Produced by Kinetix Global Live GmbH.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Festival</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem;">
+            <li><a href="#lineup" style="color: var(--text-secondary); text-decoration: none;">3-Day Lineup</a></li>
+            <li><a href="#venue" style="color: var(--text-secondary); text-decoration: none;">Arena Map</a></li>
+            <li><a href="#badge-builder" style="color: var(--text-secondary); text-decoration: none;">Badge Generator</a></li>
+            <li><a href="#tickets" style="color: var(--text-secondary); text-decoration: none;">Tickets & Pass Tiers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Partners</h4>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem;">
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Become a Sponsor</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Press Credentials</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Volunteer Crew</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Food Truck Vendor</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Join Telegram & Alerts</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Get secret set times and afterparty invitations.
+          </p>
+          <form onsubmit="event.preventDefault(); showToast('Subscribed to Kinetix secret channel!');" style="display: flex; gap: 0.4rem;">
+            <input type="email" placeholder="Your email..." required style="background: var(--bg-surface); border: 2px solid var(--border-subtle); color: #ffffff; padding: 0.6rem; border-radius: var(--radius-sm); font-size: 0.85rem; flex: 1; outline: none;">
+            <button type="submit" class="btn-brutal btn-lime btn-sm-brutal">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: 2rem; font-size: 0.82rem; color: var(--text-muted); flex-wrap: wrap; gap: 1rem;">
+        <div>
+          © 2026 KINETIX GLOBAL LIVE. ALL RIGHTS RESERVED.
+        </div>
+        <div>
+          BERLIN OLYMPIC ARENA • CO-PRODUCED WITH SYNTHETIC ARTS FOUNDATION
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CHECKOUT MODAL
+       ========================================================================== -->
+  <div class="event-modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="event-modal-dialog">
+      <div class="modal-header-brutal">
+        <div>
+          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">OFFICIAL CHECKOUT</span>
+          <h3 style="font-size: 1.35rem; margin-top: 0.4rem;" id="modalTierSummary">VIP Backstage Pass - $349</h3>
+        </div>
+        <button class="modal-close-cross" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div style="padding: 2rem;">
+        <form id="ticketCheckoutForm">
+          <div style="margin-bottom: 1.2rem;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Ticket Holder Name</label>
+            <input type="text" required placeholder="Full Legal Name" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
+          </div>
+
+          <div style="margin-bottom: 1.2rem;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Email for Digital NFC Pass Delivery</label>
+            <input type="email" required placeholder="attendee@domain.com" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
+          </div>
+
+          <div style="margin-bottom: 1.8rem;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Payment Method</label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem;">
+              <button type="button" class="btn-brutal btn-sm-brutal btn-lime">Apple Pay / Google Pay</button>
+              <button type="button" class="btn-brutal btn-sm-brutal btn-ghost-brutal">Credit Card</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-brutal btn-pink" style="width: 100%;">
+            Authorize & Generate Pass 🎟️
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

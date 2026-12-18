@@ -1,0 +1,12 @@
+{
+  "name": "kinetix-event-management-website",
+  "version": "1.0.0",
+  "description": "KINETIX 2026 — High-Energy Global Music, Tech & Creative Festival Management Platform",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "keywords": ["event-management", "festival-website", "tickets", "lineup", "conference", "modern-ui"],
+  "author": "Antigravity",
+  "license": "MIT"
+}

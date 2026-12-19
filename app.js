@@ -1,73 +1,73 @@
 /**
- * KINETIX 2026 — Event & Festival Platform
+ * SADO FEST 2027 — Event & Festival Platform
  * Interactive Lineup, Live Badge Generator & Countdown
  */
 
 const LINEUP = [
   {
     id: 1,
-    name: "AURA NOVA",
+    name: "TUN SADOSI",
     day: "day1",
     stage: "mainstage",
-    stageLabel: "Mainstage Electro",
+    stageLabel: "Katta sahna",
     time: "22:00 - 00:00",
-    genre: "Melodic Techno / Cyberpunk",
-    bio: "Headlining Friday night with an immersive 360-degree laser projection and unreleased neural bass tracks.",
+    genre: "Elektron musiqa",
+    bio: "Juma kechasining asosiy chiqishi. Yangi albomdagi qoʻshiqlar birinchi marta jonli ijroda.",
     image: "./assets/images/speaker-portrait.jpg"
   },
   {
     id: 2,
-    name: "CYBER VOID",
+    name: "QORA DENGIZ",
     day: "day1",
     stage: "arena",
-    stageLabel: "Keynote Arena",
+    stageLabel: "Arena",
     time: "19:30 - 21:00",
-    genre: "Keynote & Live Synthesizer",
-    bio: "World premiere of AI-assisted live orchestra synthesis and generative algorithmic beats.",
+    genre: "Rok",
+    bio: "Toshkentning eng eski rok guruhlaridan biri — 15 yillik tarixdagi qoʻshiqlari bilan.",
     image: "./assets/images/festival-hero.jpg"
   },
   {
     id: 3,
-    name: "DR. ELENA CHEN",
+    name: "JASUR MIRZAYEV",
     day: "day2",
     stage: "dome",
-    stageLabel: "Future AI Dome",
+    stageLabel: "Maʼruza zali",
     time: "14:00 - 15:30",
-    genre: "Keynote: Bio-Digital Synthesis",
-    bio: "Chief AI Architect at NeuralDynamics discussing the future of synthetic creativity and human augmentation.",
+    genre: "Suhbat: ovoz yozish",
+    bio: "Ovoz muhandisi. Studiyada albom qanday yozilishi va uyda musiqa yozishni qayerdan boshlash haqida suhbat.",
     image: "./assets/images/speaker-portrait.jpg"
   },
   {
     id: 4,
-    name: "NEON PROTOCOL",
+    name: "ZAMIN",
     day: "day2",
     stage: "mainstage",
-    stageLabel: "Mainstage Electro",
+    stageLabel: "Katta sahna",
     time: "23:00 - 02:00",
-    genre: "Industrial Acid & Hardwave",
-    bio: "High-octane Berlin warehouse energy with wall-of-sound analog modular gear and laser choreography.",
+    genre: "Elektro-folk",
+    bio: "Doira, gʻijjak va elektron ritm — xalq kuylari yangi ijroda.",
     image: "./assets/images/festival-hero.jpg"
   },
   {
     id: 5,
-    name: "SOLARIS DUSK",
+    name: "SABO TRIO",
     day: "day3",
     stage: "lounge",
-    stageLabel: "Ambient Lounge",
+    stageLabel: "Bogʻ sahnasi",
     time: "17:00 - 19:00",
-    genre: "Binaural Chill & Modular Ambient",
-    bio: "Sunset meditation soundscape tuned to 432Hz with spatial multi-channel speaker arrays.",
+    genre: "Akustik",
+    bio: "Kun botishida bogʻ sahnasida gitara, rubob va ovoz. Oilalar bilan kelishga mos.",
     image: "./assets/images/festival-hero.jpg"
   },
   {
     id: 6,
-    name: "KAI ROSS & ECHOES",
+    name: "TOSHKENT KAMER ORKESTRI",
     day: "day3",
     stage: "mainstage",
-    stageLabel: "Mainstage Electro",
+    stageLabel: "Katta sahna",
     time: "21:30 - 00:30",
-    genre: "Festival Closing Ceremony",
-    bio: "Spectacular 1,000-drone aerial light show and closing anthem for Kinetix 2026.",
+    genre: "Yakunlovchi konsert",
+    bio: "Festivalning yakunlovchi konserti: kino musiqasi va mashhur kuylar orkestr ijrosida.",
     image: "./assets/images/speaker-portrait.jpg"
   }
 ];
@@ -78,8 +78,8 @@ let selectedStage = 'all';
 let userSchedule = new Set([1, 4]);
 
 let currentTier = {
-  name: "VIP BACKSTAGE PASS",
-  price: "$349",
+  name: "VIP CHIPTA",
+  price: "1 200 000 soʻm",
   badgeColor: "#ff2a70"
 };
 
@@ -117,8 +117,8 @@ function setTheme(theme) {
 
 // Live Countdown
 function initCountdown() {
-  // Target: Oct 24, 2026
-  const targetDate = new Date("2026-10-24T18:00:00").getTime();
+  // Festival boshlanishi: 2027-yil 21-may
+  const targetDate = new Date("2027-05-21T18:00:00").getTime();
 
   function update() {
     const now = new Date().getTime();
@@ -186,9 +186,9 @@ function renderLineup() {
         <p class="artist-bio-brief">${art.bio}</p>
         <div class="artist-card-footer">
           <button class="btn-brutal btn-sm-brutal schedule-toggle-btn ${inSchedule ? 'btn-pink' : 'btn-lime'}" data-id="${art.id}">
-            ${inSchedule ? '✔ In My Schedule' : '+ Add to Schedule'}
+            ${inSchedule ? '✔ Rejamda' : '+ Rejamga qoʻshish'}
           </button>
-          <button class="btn-brutal btn-ghost-brutal btn-sm-brutal" onclick="showToast('Playing preview teaser for ${art.name} 🎵')">
+          <button class="btn-brutal btn-ghost-brutal btn-sm-brutal" onclick="showToast('${art.name}: qisqa parcha tez orada')">
             Play Teaser
           </button>
         </div>
@@ -203,10 +203,10 @@ function renderLineup() {
       const id = parseInt(btn.getAttribute('data-id'), 10);
       if (userSchedule.has(id)) {
         userSchedule.delete(id);
-        showToast("Removed from your festival schedule");
+        showToast("Rejangizdan olib tashlandi");
       } else {
         userSchedule.add(id);
-        showToast("Added to your personalized schedule! ★");
+        showToast("Rejangizga qoʻshildi");
       }
       renderLineup();
       updateScheduleCount();
@@ -216,7 +216,7 @@ function renderLineup() {
 
 function updateScheduleCount() {
   const badge = document.getElementById('scheduleCountBadge');
-  if (badge) badge.textContent = `${userSchedule.size} Saved`;
+  if (badge) badge.textContent = `${userSchedule.size} ta saqlangan`;
 }
 
 // Lineup Filters
@@ -253,8 +253,8 @@ function initBadgeGenerator() {
   const displayId = document.getElementById('passCardId');
 
   function updateBadge() {
-    const name = nameInput.value.trim() || "ALEXANDRA VANCE";
-    const org = orgInput.value.trim() || "@SOUND_STUDIO_BERLIN";
+    const name = nameInput.value.trim() || "DILNOZA KARIMOVA";
+    const org = orgInput.value.trim() || "TOSHKENT";
 
     if (displayName) displayName.textContent = name.toUpperCase();
     if (displayOrg) displayOrg.textContent = org.toUpperCase();
@@ -282,7 +282,7 @@ function initBadgeGenerator() {
 
       currentTier = { name: tierName, price: tierPrice, badgeColor: tierColor };
       updateBadge();
-      showToast(`Selected tier: ${tierName} (${tierPrice})`);
+      showToast(`Tanlangan chipta: ${tierName} (${tierPrice})`);
     });
   });
 
@@ -306,7 +306,7 @@ function initVenueMap() {
       const cap = zone.getAttribute('data-zone-cap');
       const sound = zone.getAttribute('data-zone-sound');
 
-      showToast(`Zone: ${name} | Cap: ${cap} | Audio: ${sound} 🔊`);
+      showToast(`${name}: ${cap}, ${sound}`);
     });
   });
 }
@@ -325,7 +325,7 @@ function initModals() {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       closeModals();
-      showToast(`Ticket Confirmed for ${currentTier.name}! Digital Wallet pass issued 🎟️`);
+      showToast(`Chipta tayyor: ${currentTier.name}. SMS orqali yuboriladi.`);
     });
   }
 
@@ -338,7 +338,7 @@ function openCheckoutModal(tier = null) {
   const modal = document.getElementById('checkoutModal');
   if (tier) {
     const summary = document.getElementById('modalTierSummary');
-    if (summary) summary.textContent = `${tier} - ${currentTier.price}`;
+    if (summary) summary.textContent = `${tier} — ${currentTier.price}`;
   }
   if (modal) modal.classList.add('open');
 }

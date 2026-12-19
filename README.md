@@ -1,25 +1,34 @@
-# KINETIX 2026 — Global Music, Tech & Creative Festival Platform
+# Sado Fest 2027
 
-High-voltage, acid-vibrant event management & festival website design.
+Toshkentdagi uch kunlik musiqa festivali sayti (21–23-may, Humo Arena).
 
-![Kinetix Preview](./assets/images/festival-hero.jpg)
+Sayt: https://kinetix-festival-event.vercel.app
 
-## Features
-- **High-Voltage Festival Aesthetic**: Acid Lime (#e2f952), Electric Pink (#ff2a70), and Deep Ink Purple (#090414) with Syne & Space Grotesk brutalist typography.
-- **Sound Equalizer Beats**: Live CSS keyframe audio visualizer bars in the hero.
-- **Live Countdown Clock**: Real-time ticker tracking days, hours, minutes, and seconds until the festival.
-- **Interactive 3-Day Lineup & Schedule**: Filter by Day 1-3, Stages (Mainstage, AI Dome, Keynote Arena, Ambient Lounge), and dynamic "Add to My Schedule" button with saved act counter.
-- **Dynamic Holographic Badge Generator**: Interactive attendee name & organization input that renders a live physical festival pass with barcode and NFC serial numbers.
-- **Interactive Arena Map**: Clickable experience zones with live audio output and capacity specs.
-- **Instant Checkout Modal**: Fast pass claiming with simulated digital wallet delivery.
+## Nimalar bor
 
-## Local Server
-```bash
-node serve.js
-# Runs at http://localhost:5000
+- Festival boshlanishigacha qolgan vaqt hisoblagichi
+- Kunlar boʻyicha dastur, chiqishlarni oʻz rejangizga saqlash
+- Shaxsiy chipta (badge) yasash
+- Arena xaritasi
+- Chipta turlari soʻmda va xarid oynasi
+
+## Ishga tushirish
+
+Oddiy HTML, CSS va JavaScript — yigʻish (build) shart emas. `index.html` faylini brauzerda oching yoki istalgan statik serverda ishga tushiring:
+
+```
+npx serve .
 ```
 
-## Vercel Deployment
-```bash
-npx vercel --prod
-```
+Ikonkalar: Font Awesome 6.5.2.
+
+## Suratlar
+
+Wikimedia Commonsʼdan, erkin litsenziyada:
+
+- [Antonia95HH](https://commons.wikimedia.org/wiki/File:DB23_--_Fire_Stage_by_Day.jpg) — CC BY-SA 4.0
+- [Myself248](https://commons.wikimedia.org/wiki/File:Detroit_Electronic_Music_Festival_2002_main_stage_and_crowd_after_dark.jpg) — CC BY-SA 4.0
+
+## Eslatma
+
+Bu UI namunasi. Tashkilot nomi, odamlar, manzil, narxlar va fikrlar oʻylab topilgan, haqiqiy biznesga aloqasi yoʻq.

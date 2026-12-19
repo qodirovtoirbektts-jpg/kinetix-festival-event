@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="uz" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KINETIX 2026 — Global Music, Tech & Creative Festival Management</title>
-  <meta name="description" content="Kinetix 2026 is an experiential festival and summit gathering 25,000 attendees, 80+ global electronic artists, and synthetic AI visionaries.">
-  <meta name="keywords" content="Event Management, Festival Website, Kinetix, Tickets, Electronic Music, Creative Tech, Lineup">
+  <title>Sado Fest 2027 — Toshkentdagi uch kunlik musiqa festivali</title>
+  <meta name="description" content="Sado Fest 2027 — 21–23-may kunlari Toshkentda oʻtadigan uch kunlik musiqa festivali.">
+  <meta name="keywords" content="festival, Toshkent, konsert, chipta, Sado Fest">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="KINETIX 2026 — Global Festival & Summit">
-  <meta property="og:description" content="3 Days, 4 Stages, 80+ Artists. Berlin Olympic Arena. October 24-26, 2026.">
+  <meta property="og:title" content="Sado Fest 2027 — Toshkent">
+  <meta property="og:description" content="Uch kun, toʻrtta sahna. Toshkent, 21–23-may, 2027.">
   <meta property="og:image" content="./assets/images/festival-hero.jpg">
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23090414'/><path d='M25 20 L45 50 L25 80 L50 80 L70 50 L50 20 Z' fill='%23e2f952'/><circle cx='75' cy='50' r='12' fill='%23ff2a70'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c3aed'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,35 +26,35 @@
        ========================================================================== -->
   <header class="event-nav" id="topNav">
     <div class="container nav-wrapper">
-      <a href="#" class="event-brand" aria-label="Kinetix 2026 Home">
-        <span class="brand-flash-badge">KTX</span>
-        <span class="brand-name">KINETIX<span class="text-lime">'26</span></span>
+      <a href="#" class="event-brand" aria-label="Sado Fest bosh sahifasi">
+        <span class="brand-flash-badge">SF</span>
+        <span class="brand-name">SADO FEST<span class="text-lime">ʼ27</span></span>
       </a>
 
-      <nav aria-label="Festival Navigation">
+      <nav aria-label="Asosiy menyu">
         <ul class="nav-links-list">
-          <li><a href="#lineup">Lineup</a></li>
-          <li><a href="#badge-builder">Badge Pass</a></li>
-          <li><a href="#venue">Venue Map</a></li>
-          <li><a href="#tickets">Tickets</a></li>
+          <li><a href="#lineup">Dastur</a></li>
+          <li><a href="#badge-builder">Chipta</a></li>
+          <li><a href="#venue">Xarita</a></li>
+          <li><a href="#tickets">Chiptalar</a></li>
         </ul>
       </nav>
 
       <div class="nav-controls">
         <!-- Schedule Tracker -->
-        <span id="scheduleCountBadge" class="artist-stage-badge" style="cursor: pointer;" onclick="showToast('Your saved schedule is active!')">
-          2 Saved
+        <span id="scheduleCountBadge" class="artist-stage-badge" style="cursor: pointer;" onclick="showToast('Saqlangan chiqishlar roʻyxati pastda, «Dastur» boʻlimida')">
+          2 ta saqlangan
         </span>
 
         <!-- Theme Selector -->
-        <div class="theme-pill-selector" role="group" aria-label="Theme Switcher">
-          <button class="theme-opt-btn active" data-theme-set="dark" title="Electric Night Mode">⚡ Night</button>
-          <button class="theme-opt-btn" data-theme-set="light" title="Daylight Rave Mode">☀️ Rave</button>
-          <button class="theme-opt-btn" data-theme-set="acid" title="Acid Cyber Mode">🧪 Acid</button>
+        <div class="theme-pill-selector" role="group" aria-label="Rang">
+          <button class="theme-opt-btn active" data-theme-set="dark" title="Tungi"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Tun</button>
+          <button class="theme-opt-btn" data-theme-set="light" title="Kunduzgi"><i class="fa-solid fa-sun" aria-hidden="true"></i> Kun</button>
+          <button class="theme-opt-btn" data-theme-set="acid" title="Yorqin"><i class="fa-solid fa-flask" aria-hidden="true"></i> Yorqin</button>
         </div>
 
-        <button class="btn-brutal btn-lime btn-sm-brutal" onclick="openCheckoutModal('VIP Backstage Pass')">
-          Get Tickets
+        <button class="btn-brutal btn-lime btn-sm-brutal" onclick="openCheckoutModal('VIP chipta')">
+          Chipta olish
         </button>
       </div>
     </div>
@@ -66,21 +67,21 @@
     <div class="container hero-grid">
       <div>
         <div class="festival-badge-pill">
-          <span>✦ OCT 24 - 26, 2026</span>
-          <span style="color: #ffffff;">• BERLIN OLYMPIC ARENA</span>
+          <span>21–23-may, 2027</span>
+          <span style="color: #ffffff;">• Toshkent, Humo Arena</span>
         </div>
 
         <h1 class="hero-main-title">
-          WHERE SOUND MEETS <br>
-          <span class="gradient-text-acid">SYNTHETIC FUTURE.</span>
+          Uch kun musiqa, <br>
+          <span class="gradient-text-acid">toʻrtta sahna.</span>
         </h1>
 
         <p class="hero-description">
-          80+ global electronic headliners, neural visual architects, and interactive installations across 4 sensory arenas. 25,000 festival-goers united in sound.
+          Elektron musiqa, rok, akustik kechalar va ovoz muhandislari bilan suhbatlar. Kunduzi bogʻ sahnasida oilaviy dastur, kechasi Katta sahnada asosiy konsertlar.
         </p>
 
         <!-- Sound Beat Visualizer -->
-        <div class="sound-equalizer-strip" title="Live BPM Visualizer">
+        <div class="sound-equalizer-strip" title="Ovoz koʻrsatkichi">
           <div class="eq-bar"></div>
           <div class="eq-bar"></div>
           <div class="eq-bar"></div>
@@ -88,16 +89,16 @@
           <div class="eq-bar"></div>
           <div class="eq-bar"></div>
           <span style="font-family: var(--font-mono); font-size: 0.8rem; margin-left: 0.8rem; color: var(--neon-lime);">
-            142 BPM LIVE • ARENA SOUNDCHECK
+            Sahnada ovoz sinovi
           </span>
         </div>
 
         <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
           <a href="#tickets" class="btn-brutal btn-lime">
-            Claim Early Bird Pass →
+            Erta chipta olish →
           </a>
           <a href="#lineup" class="btn-brutal btn-ghost-brutal">
-            Explore 3-Day Lineup
+            Dasturni koʻrish
           </a>
         </div>
       </div>
@@ -106,45 +107,44 @@
       <div class="hero-ticket-box">
         <div class="ticket-header-meta">
           <div>
-            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">EVENT COUNTDOWN</div>
-            <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 800;">DOORS OPEN IN:</div>
+            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">Festivalgacha</div>
+            <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 800;">Eshiklar ochilishiga:</div>
           </div>
-          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">94% SOLD OUT</span>
+          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">Chiptalarning 60% sotilgan</span>
         </div>
 
         <!-- Countdown Tiles -->
         <div class="countdown-tiles-grid">
           <div class="timer-cell">
             <div class="timer-num" id="cdDays">184</div>
-            <div class="timer-label">Days</div>
+            <div class="timer-label">kun</div>
           </div>
           <div class="timer-cell">
             <div class="timer-num" id="cdHours">14</div>
-            <div class="timer-label">Hours</div>
+            <div class="timer-label">soat</div>
           </div>
           <div class="timer-cell">
             <div class="timer-num" id="cdMinutes">28</div>
-            <div class="timer-label">Mins</div>
+            <div class="timer-label">daqiqa</div>
           </div>
           <div class="timer-cell">
             <div class="timer-num" id="cdSeconds" style="color: var(--neon-pink);">45</div>
-            <div class="timer-label">Secs</div>
+            <div class="timer-label">soniya</div>
           </div>
         </div>
 
         <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
           <div style="display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 700; margin-bottom: 0.4rem;">
-            <span>Phase 2 Tickets Remaining:</span>
-            <span class="text-lime">142 Passes</span>
+            <span>Erta narxdagi chiptalar qoldi:</span>
+            <span class="text-lime">1 420 ta</span>
           </div>
           <div style="width: 100%; height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden;">
             <div style="width: 86%; height: 100%; background: var(--acid-gradient);"></div>
           </div>
         </div>
 
-        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('General Admission Tier')" style="width: 100%;">
-          Fast Checkout with Apple Pay ⚡
-        </button>
+        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('Oddiy chipta')" style="width: 100%;">
+          Click yoki Payme bilan toʻlash <i class="fa-solid fa-bolt" aria-hidden="true"></i>        </button>
       </div>
     </div>
   </section>
@@ -154,8 +154,7 @@
        ========================================================================== -->
   <aside class="marquee-band" aria-hidden="true">
     <div class="marquee-track">
-      ✦ 3 DAYS ✦ 4 STAGES ✦ 80+ ARTISTS & VISIONARIES ✦ 25,000 ATTENDEES ✦ BERLIN OLYMPIC ARENA ✦ OCTOBER 24-26, 2026 ✦ 3 DAYS ✦ 4 STAGES ✦ 80+ ARTISTS & VISIONARIES ✦ 25,000 ATTENDEES ✦ BERLIN OLYMPIC ARENA ✦ OCTOBER 24-26, 2026 ✦
-    </div>
+      ✦ 21–23-MAY ✦ TOSHKENT ✦ 4 TA SAHNA ✦ ELEKTRON, ROK, AKUSTIK ✦ OILAVIY KUNDUZGI DASTUR ✦ 21–23-MAY ✦ TOSHKENT ✦ 4 TA SAHNA ✦ ELEKTRON, ROK, AKUSTIK ✦ OILAVIY KUNDUZGI DASTUR </div>
   </aside>
 
   <!-- ==========================================================================
@@ -164,28 +163,28 @@
   <section class="section-event" id="lineup">
     <div class="container">
       <div class="section-head-center">
-        <span class="tag-pill">Curated Program</span>
-        <h2 class="section-headline">Headliners & Keynote Visionaries</h2>
+        <span class="tag-pill">Dastur</span>
+        <h2 class="section-headline">Kim chiqadi</h2>
         <p style="color: var(--text-secondary); font-size: 1.1rem;">
-          Experience groundbreaking live synthesis, spatial techno, and visionary discussions on synthetic intelligence and audio-visual performance.
+          Kun va sahnani tanlang. Yoqqan chiqishni «Rejamga qoʻshish» tugmasi bilan saqlab qoʻying — roʻyxat brauzeringizda qoladi.
         </p>
       </div>
 
       <!-- Filters -->
       <div class="lineup-filter-row">
         <div class="day-pills-group" role="tablist">
-          <button class="day-btn active" data-day="day1">FRI OCT 24</button>
-          <button class="day-btn" data-day="day2">SAT OCT 25</button>
-          <button class="day-btn" data-day="day3">SUN OCT 26</button>
-          <button class="day-btn" data-day="all">ALL DAYS</button>
+          <button class="day-btn active" data-day="day1">Juma, 21-may</button>
+          <button class="day-btn" data-day="day2">Shanba, 22-may</button>
+          <button class="day-btn" data-day="day3">Yakshanba, 23-may</button>
+          <button class="day-btn" data-day="all">Hamma kunlar</button>
         </div>
 
         <div class="stage-pills-group">
-          <button class="stage-btn active" data-stage="all">All Arenas</button>
-          <button class="stage-btn" data-stage="mainstage">Mainstage Electro</button>
-          <button class="stage-btn" data-stage="arena">Keynote Arena</button>
-          <button class="stage-btn" data-stage="dome">Future AI Dome</button>
-          <button class="stage-btn" data-stage="lounge">Ambient Lounge</button>
+          <button class="stage-btn active" data-stage="all">Hamma sahnalar</button>
+          <button class="stage-btn" data-stage="mainstage">Katta sahna</button>
+          <button class="stage-btn" data-stage="arena">Arena</button>
+          <button class="stage-btn" data-stage="dome">Maʼruza zali</button>
+          <button class="stage-btn" data-stage="lounge">Bogʻ sahnasi</button>
         </div>
       </div>
 
@@ -202,44 +201,44 @@
   <section class="section-event" id="badge-builder" style="background: var(--bg-surface); border-top: 3px solid #ffffff; border-bottom: 3px solid #ffffff;">
     <div class="container">
       <div class="section-head-center">
-        <span class="tag-pill" style="background: var(--neon-lime); color: #090414;">Interactive Badge Lab</span>
-        <h2 class="section-headline">Generate Your Festival Hologram Pass</h2>
+        <span class="tag-pill" style="background: var(--neon-lime); color: #090414;">Chipta</span>
+        <h2 class="section-headline">Chiptangizni tayyorlang</h2>
         <p style="color: var(--text-secondary); font-size: 1.1rem;">
-          Type your credentials, select your festival access tier, and watch your personalized holographic pass generate live.
+          Chipta turini tanlang va ismingizni yozing — chipta qanday koʻrinishini oʻng tomonda koʻrasiz.
         </p>
       </div>
 
       <div class="badge-generator-container">
         <!-- Inputs & Tier Choices -->
         <div>
-          <h3 style="font-size: 1.4rem; margin-bottom: 1.5rem;">Select Access Tier:</h3>
+          <h3 style="font-size: 1.4rem; margin-bottom: 1.5rem;">Chipta turi:</h3>
 
           <div class="ticket-tiers-selection">
             <!-- Tier 1 -->
-            <div class="tier-option-card" data-tier-name="GENERAL ADMISSION" data-tier-price="$149" data-tier-color="#00f0ff">
+            <div class="tier-option-card" data-tier-name="UCH KUNLIK CHIPTA" data-tier-price="450 000 soʻm" data-tier-color="#00f0ff">
               <div>
-                <h4 style="font-size: 1.15rem;">GA 3-Day Festival Pass</h4>
-                <p style="font-size: 0.85rem; color: var(--text-muted);">Access to all 4 stages & sound arenas</p>
+                <h4 style="font-size: 1.15rem;">Uch kunlik chipta</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Barcha toʻrtta sahnaga kirish</p>
               </div>
-              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-cyan">$149</div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-cyan">450 000</div>
             </div>
 
             <!-- Tier 2 -->
-            <div class="tier-option-card selected" data-tier-name="VIP BACKSTAGE PASS" data-tier-price="$349" data-tier-color="#ff2a70">
+            <div class="tier-option-card selected" data-tier-name="VIP CHIPTA" data-tier-price="1 200 000 soʻm" data-tier-color="#ff2a70">
               <div>
-                <h4 style="font-size: 1.15rem;">VIP Backstage Pass (Popular)</h4>
-                <p style="font-size: 0.85rem; color: var(--text-muted);">Fast-track entry, open bar & artist lounge</p>
+                <h4 style="font-size: 1.15rem;">VIP chipta</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Alohida kirish, Katta sahna oldidagi joy, VIP terassa</p>
               </div>
-              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-pink">$349</div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-pink">1 200 000</div>
             </div>
 
             <!-- Tier 3 -->
-            <div class="tier-option-card" data-tier-name="FOUNDER & PATRON ALL-ACCESS" data-tier-price="$799" data-tier-color="#e2f952">
+            <div class="tier-option-card" data-tier-name="HOMIY CHIPTASI" data-tier-price="3 000 000 soʻm" data-tier-color="#e2f952">
               <div>
-                <h4 style="font-size: 1.15rem;">Founder & Patron Pass</h4>
-                <p style="font-size: 0.85rem; color: var(--text-muted);">Exclusive speaker dinner & NFT lifetime access</p>
+                <h4 style="font-size: 1.15rem;">Homiy chiptasi</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Ijrochilar bilan kechki ovqat, ismingiz homiylar roʻyxatida</p>
               </div>
-              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-lime">$799</div>
+              <div style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900;" class="text-lime">3 000 000</div>
             </div>
           </div>
 
@@ -247,21 +246,21 @@
           <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
             <div>
               <label style="display: block; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">
-                Your Full Name:
+                Ismingiz:
               </label>
-              <input type="text" id="passNameInput" value="Alexandra Vance" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; outline: none;">
+              <input type="text" id="passNameInput" value="Masalan: Dilnoza Karimova" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; outline: none;">
             </div>
 
             <div>
               <label style="display: block; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">
-                Studio, Label or Company:
+                Shahar yoki tashkilot:
               </label>
-              <input type="text" id="passOrgInput" value="@SOUND_STUDIO_BERLIN" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-mono); font-size: 0.95rem; outline: none;">
+              <input type="text" id="passOrgInput" value="TOSHKENT" style="width: 100%; background: var(--bg-main); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-mono); font-size: 0.95rem; outline: none;">
             </div>
           </div>
 
           <button class="btn-brutal btn-lime" onclick="openCheckoutModal(currentTier.name)" style="width: 100%;">
-            Confirm & Mint Digital Pass →
+            Chiptani tayyorlash →
           </button>
         </div>
 
@@ -273,26 +272,26 @@
 
             <div class="pass-header">
               <div>
-                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon-lime);">BERLIN ARENA • 2026</div>
-                <div class="pass-event-title">KINETIX '26</div>
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon-lime);">TOSHKENT • 2027</div>
+                <div class="pass-event-title">SADO FEST '27</div>
               </div>
-              <span id="passCardTier" class="pass-tier-badge">VIP BACKSTAGE PASS</span>
+              <span id="passCardTier" class="pass-tier-badge">VIP CHIPTA</span>
             </div>
 
             <!-- Center Attendee Identity -->
             <div class="pass-attendee-info">
-              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">OFFICIAL ATTENDEE</div>
-              <div class="pass-name-display" id="passCardName">ALEXANDRA VANCE</div>
-              <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan);" id="passCardOrg">@SOUND_STUDIO_BERLIN</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">TOMOSHABIN</div>
+              <div class="pass-name-display" id="passCardName">DILNOZA KARIMOVA</div>
+              <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan);" id="passCardOrg">TOSHKENT</div>
             </div>
 
             <!-- Barcode & Gate Verification -->
             <div class="pass-barcode-strip">
               <div>
-                <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted);">PASS ID / ENCRYPTED NFC</div>
-                <div style="font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700;" id="passCardId">KTX-26-84912</div>
+                <div style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted);">CHIPTA RAQAMI</div>
+                <div style="font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700;" id="passCardId">SF-27-84912</div>
               </div>
-              <div class="barcode-lines" title="NFC Barcode">||||||||||||||||||</div>
+              <div class="barcode-lines" title="Shtrix kod">||||||||||||||||||</div>
             </div>
           </div>
         </div>
@@ -306,44 +305,44 @@
   <section class="section-event" id="venue">
     <div class="container">
       <div class="section-head-center">
-        <span class="tag-pill">Arena Layout</span>
-        <h2 class="section-headline">Interactive Experience Zones</h2>
+        <span class="tag-pill">Xarita</span>
+        <h2 class="section-headline">Festival hududi</h2>
         <p style="color: var(--text-secondary); font-size: 1.1rem;">
-          Click any zone below to view stage capacity, sound output, and live activities.
+          Hududni bosing — u yerda nechta odam sigʻishi va nima boʻlishi chiqadi.
         </p>
       </div>
 
       <div class="map-canvas-card">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed rgba(255,255,255,0.2); padding-bottom: 1rem;">
-          <h3 style="font-size: 1.3rem;">BERLIN OLYMPIC STADIUM VENUE MAP</h3>
+          <h3 style="font-size: 1.3rem;">HUMO ARENA VA ATROFIDAGI BOGʻ</h3>
           <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--neon-lime);">
-            <span class="zone-ping-dot"></span> 4 ZONES ACTIVE
+            <span class="zone-ping-dot"></span> 4 TA HUDUD
           </span>
         </div>
 
         <div class="venue-radar-grid">
-          <div class="zone-box" data-zone-name="MAINSTAGE ELECTRO" data-zone-cap="14,000 capacity" data-zone-sound="118 dB Sound Wall">
+          <div class="zone-box" data-zone-name="Katta sahna" data-zone-cap="8 000 kishi" data-zone-sound="asosiy konsertlar">
             <span class="zone-ping-dot"></span>
-            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">01. Mainstage Electro</h4>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">14,000 Cap • 360 Lasers</p>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">01. Katta sahna</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">8 000 kishi • asosiy konsertlar</p>
           </div>
 
-          <div class="zone-box" data-zone-name="FUTURE AI DOME" data-zone-cap="4,500 capacity" data-zone-sound="Spatial 64-Channel Audio">
+          <div class="zone-box" data-zone-name="Maʼruza zali" data-zone-cap="600 kishi" data-zone-sound="suhbat va masterklasslar">
             <span class="zone-ping-dot" style="background: var(--neon-pink); box-shadow: 0 0 10px var(--neon-pink);"></span>
-            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">02. Future AI Dome</h4>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">4,500 Cap • Hologram Projections</p>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">02. Maʼruza zali</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">600 kishi • suhbat va masterklasslar</p>
           </div>
 
-          <div class="zone-box" data-zone-name="VIP SKYDECK LOUNGE" data-zone-cap="1,200 VIPs" data-zone-sound="Premium Acoustic Treatment">
+          <div class="zone-box" data-zone-name="VIP terassa" data-zone-cap="400 kishi" data-zone-sound="ijrochilar bilan uchrashuv">
             <span class="zone-ping-dot" style="background: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan);"></span>
-            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">03. VIP Skydeck Lounge</h4>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">1,200 VIP Cap • Artist Meet & Greet</p>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">03. VIP terassa</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">400 kishi • ijrochilar bilan uchrashuv</p>
           </div>
 
-          <div class="zone-box" data-zone-name="NIGHT STREET MARKET" data-zone-cap="Unlimited" data-zone-sound="Ambient chill zone">
+          <div class="zone-box" data-zone-name="Taomlar koʻchasi" data-zone-cap="cheklanmagan" data-zone-sound="25 ta oshxona">
             <span class="zone-ping-dot" style="background: var(--neon-orange); box-shadow: 0 0 10px var(--neon-orange);"></span>
-            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">04. Street Food & Biergarten</h4>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">30+ Artisanal Food Trucks</p>
+            <h4 style="font-size: 1.15rem; margin-top: 0.5rem;">04. Taomlar koʻchasi</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.3rem;">25 ta oshxona va qahvaxona</p>
           </div>
         </div>
       </div>
@@ -357,13 +356,13 @@
     <div class="container">
       <div style="background: var(--neon-lime); color: #090414; border: 4px solid #ffffff; border-radius: var(--radius-xl); padding: 5rem 2rem; box-shadow: 12px 12px 0px var(--neon-pink);">
         <h2 style="font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1; margin-bottom: 1.5rem;">
-          DON'T MISS THE BIGGEST EVENT OF 2026.
+          Erta narxdagi chiptalar tugashidan oldin oling.
         </h2>
         <p style="font-size: 1.25rem; font-weight: 700; max-width: 680px; margin: 0 auto 2.5rem;">
-          Tier 2 Early-Bird tickets will close when the countdown timer hits zero. Group discounts available for 5+ attendees.
+          Erta narx 1-aprelgacha amal qiladi. 5 kishidan ortiq guruhga 10% chegirma — Telegram orqali yozing.
         </p>
-        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('VIP All-Access')" style="font-size: 1.2rem; padding: 1.1rem 2.8rem;">
-          Get Your Passes Now →
+        <button class="btn-brutal btn-pink" onclick="openCheckoutModal('VIP chipta')" style="font-size: 1.2rem; padding: 1.1rem 2.8rem;">
+          Chipta olish →
         </button>
       </div>
     </div>
@@ -377,56 +376,57 @@
       <div class="footer-brutal-grid">
         <div>
           <div class="event-brand" style="margin-bottom: 1rem;">
-            <span class="brand-flash-badge">KTX</span>
-            <span class="brand-name">KINETIX<span class="text-lime">'26</span></span>
+            <span class="brand-flash-badge">SF</span>
+            <span class="brand-name">SADO FEST<span class="text-lime">ʼ27</span></span>
           </div>
           <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; max-width: 320px;">
-            The world's leading creative convergence festival. Produced by Kinetix Global Live GmbH.
+            Toshkentdagi uch kunlik musiqa festivali. 2023-yildan beri har bahorda oʻtkaziladi.
           </p>
         </div>
 
         <div>
           <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Festival</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem;">
-            <li><a href="#lineup" style="color: var(--text-secondary); text-decoration: none;">3-Day Lineup</a></li>
-            <li><a href="#venue" style="color: var(--text-secondary); text-decoration: none;">Arena Map</a></li>
-            <li><a href="#badge-builder" style="color: var(--text-secondary); text-decoration: none;">Badge Generator</a></li>
-            <li><a href="#tickets" style="color: var(--text-secondary); text-decoration: none;">Tickets & Pass Tiers</a></li>
+            <li><a href="#lineup" style="color: var(--text-secondary); text-decoration: none;">Dastur</a></li>
+            <li><a href="#venue" style="color: var(--text-secondary); text-decoration: none;">Xarita</a></li>
+            <li><a href="#badge-builder" style="color: var(--text-secondary); text-decoration: none;">Chipta</a></li>
+            <li><a href="#tickets" style="color: var(--text-secondary); text-decoration: none;">Chipta turlari</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Partners</h4>
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Hamkorlik</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem;">
-            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Become a Sponsor</a></li>
-            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Press Credentials</a></li>
-            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Volunteer Crew</a></li>
-            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Food Truck Vendor</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Homiy boʻlish</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Jurnalistlar uchun</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Koʻngilli boʻlish</a></li>
+            <li><a href="#" style="color: var(--text-secondary); text-decoration: none;">Taom sotish joyi</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Join Telegram & Alerts</h4>
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 1.2rem;">Telegram kanal</h4>
           <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
-            Get secret set times and afterparty invitations.
+            Dastur oʻzgarishlari va yangi ijrochilar haqida birinchi boʻlib bilasiz.
           </p>
-          <form onsubmit="event.preventDefault(); showToast('Subscribed to Kinetix secret channel!');" style="display: flex; gap: 0.4rem;">
-            <input type="email" placeholder="Your email..." required style="background: var(--bg-surface); border: 2px solid var(--border-subtle); color: #ffffff; padding: 0.6rem; border-radius: var(--radius-sm); font-size: 0.85rem; flex: 1; outline: none;">
-            <button type="submit" class="btn-brutal btn-lime btn-sm-brutal">Join</button>
+          <form onsubmit="event.preventDefault(); showToast('Obuna boʻldingiz. Yangiliklar Telegram orqali keladi.');" style="display: flex; gap: 0.4rem;">
+            <input type="tel" placeholder="Telefon raqamingiz" required style="background: var(--bg-surface); border: 2px solid var(--border-subtle); color: #ffffff; padding: 0.6rem; border-radius: var(--radius-sm); font-size: 0.85rem; flex: 1; outline: none;">
+            <button type="submit" class="btn-brutal btn-lime btn-sm-brutal">Obuna</button>
           </form>
         </div>
       </div>
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: 2rem; font-size: 0.82rem; color: var(--text-muted); flex-wrap: wrap; gap: 1rem;">
         <div>
-          © 2026 KINETIX GLOBAL LIVE. ALL RIGHTS RESERVED.
+          © 2026 Sado Fest. UI namunasi: festival va ijrochilar oʻylab topilgan.
         </div>
         <div>
-          BERLIN OLYMPIC ARENA • CO-PRODUCED WITH SYNTHETIC ARTS FOUNDATION
+          Toshkent, Humo Arena
         </div>
       </div>
     </div>
-  </footer>
+  <p class="photo-credits" style="font-size:12px;opacity:.7;margin:12px 0 0">Suratlar: <a href="https://commons.wikimedia.org/wiki/File:DB23_--_Fire_Stage_by_Day.jpg" target="_blank" rel="noopener" style="color:inherit">Antonia95HH</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Detroit_Electronic_Music_Festival_2002_main_stage_and_crowd_after_dark.jpg" target="_blank" rel="noopener" style="color:inherit">Myself248</a> (CC BY-SA 4.0) — Wikimedia Commons.</p>
+</footer>
 
   <!-- ==========================================================================
        CHECKOUT MODAL
@@ -435,35 +435,34 @@
     <div class="event-modal-dialog">
       <div class="modal-header-brutal">
         <div>
-          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">OFFICIAL CHECKOUT</span>
-          <h3 style="font-size: 1.35rem; margin-top: 0.4rem;" id="modalTierSummary">VIP Backstage Pass - $349</h3>
+          <span class="tag-pill" style="margin: 0; font-size: 0.7rem;">TOʻLOV</span>
+          <h3 style="font-size: 1.35rem; margin-top: 0.4rem;" id="modalTierSummary">VIP chipta</h3>
         </div>
-        <button class="modal-close-cross" aria-label="Close modal">&times;</button>
+        <button class="modal-close-cross" aria-label="Yopish">&times;</button>
       </div>
 
       <div style="padding: 2rem;">
         <form id="ticketCheckoutForm">
           <div style="margin-bottom: 1.2rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Ticket Holder Name</label>
-            <input type="text" required placeholder="Full Legal Name" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Chipta egasining ismi</label>
+            <input type="text" required placeholder="Ism va familiya" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
           </div>
 
           <div style="margin-bottom: 1.2rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Email for Digital NFC Pass Delivery</label>
-            <input type="email" required placeholder="attendee@domain.com" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Telefon raqam (chipta SMS orqali keladi)</label>
+            <input type="tel" required placeholder="+998 90 123 45 67" style="width: 100%; background: var(--bg-surface); border: 2px solid var(--border-subtle); padding: 0.8rem; border-radius: var(--radius-sm); color: #ffffff; font-family: var(--font-body); outline: none;">
           </div>
 
           <div style="margin-bottom: 1.8rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Payment Method</label>
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;">Toʻlov usuli</label>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem;">
-              <button type="button" class="btn-brutal btn-sm-brutal btn-lime">Apple Pay / Google Pay</button>
-              <button type="button" class="btn-brutal btn-sm-brutal btn-ghost-brutal">Credit Card</button>
+              <button type="button" class="btn-brutal btn-sm-brutal btn-lime">Click / Payme</button>
+              <button type="button" class="btn-brutal btn-sm-brutal btn-ghost-brutal">Uzcard / Humo karta</button>
             </div>
           </div>
 
           <button type="submit" class="btn-brutal btn-pink" style="width: 100%;">
-            Authorize & Generate Pass 🎟️
-          </button>
+            Toʻlash <i class="fa-solid fa-ticket" aria-hidden="true"></i>          </button>
         </form>
       </div>
     </div>

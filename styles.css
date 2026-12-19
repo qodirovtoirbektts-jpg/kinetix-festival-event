@@ -899,3 +899,31 @@ h1, h2, h3, .display-font {
   .venue-radar-grid { grid-template-columns: 1fr; }
   .footer-brutal-grid { grid-template-columns: 1fr; }
 }
+
+.fa-solid,.fa-brands{line-height:1}
+
+
+@media (max-width: 600px) {
+  #scheduleCountBadge { display: none; }
+  .theme-opt-btn { font-size: 0; padding: 0.45rem 0.55rem; }
+  .theme-opt-btn i { font-size: 0.9rem; }
+  .brand-name { font-size: 1.05rem; }
+  .btn-sm-brutal { padding: 0.5rem 0.7rem; font-size: 0.75rem; white-space: nowrap; }
+  .nav-controls { gap: 0.4rem; }
+  .day-pills-group { flex-wrap: wrap; }
+  .day-btn { flex: 1 1 30%; min-width: 0; }
+}
+@media (max-width: 600px) {
+  .theme-pill-selector { display: none; }
+  .ticket-tiers-selection { grid-template-columns: 1fr; }
+  .tier-option-card { min-width: 0; }
+  .tier-option-card h3, .hero-ticket-box h3 { overflow-wrap: anywhere; }
+}
+@media (max-width: 600px) {
+  .tier-option-card { flex-wrap: wrap; gap: 0.5rem; }
+  .sandbox-nav { flex-wrap: wrap; }
+}
+.badge-generator-container > * { min-width: 0; }
+@media (max-width: 600px) { .badge-generator-container { padding: 1rem; gap: 1.5rem; } }
+@media (max-width: 600px) { .payment-methods-row, .pay-methods { flex-wrap: wrap; } }
+@media (max-width: 600px) { .btn-sm-brutal { white-space: normal; min-width: 0; } }
